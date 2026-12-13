@@ -73,7 +73,7 @@ If this fails (and it's likely), you can check the Troubleshooting part of the r
 
 https://github.com/Gourieff/comfyui-reactor-node
 
-For insightface model, extract this to `ComfyUI/models/insightface/buffalo_l`:
+For InsightFace, extract the archive so the `.onnx` files are directly inside `ComfyUI/models/insightface/models/buffalo_l/`:
 
 https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip
 
